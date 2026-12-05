@@ -1,6 +1,6 @@
 # HyperOpen
 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.qmryqmm.hyperopen/total)
+[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.qmryqmm.hyperopen/total)](https://github.com/Xposed-Modules-Repo/io.github.qmryqmm.hyperopen/releases)
 
 **HyperOpen** 是一款专为 **小米澎湃 OS（Xiaomi HyperOS）** 打造的屏下指纹快捷方式（FOD QuickOpen）深度增强 Xposed / LSPosed 模块。
 
