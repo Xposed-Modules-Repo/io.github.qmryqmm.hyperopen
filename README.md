@@ -1,5 +1,7 @@
 # HyperOpen
 
+[![Xposed Repo Downloads](https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.qmryqmm.hyperopen/total?label=Xposed%20Repo&logo=github)](https://github.com/Xposed-Modules-Repo/io.github.qmryqmm.hyperopen/releases)
+
 **HyperOpen** 是一款专为 **小米澎湃 OS（Xiaomi HyperOS）** 打造的屏下指纹快捷方式（FOD QuickOpen）深度增强 Xposed / LSPosed 模块。
 
 本模块通过接管并重构系统界面（`com.android.systemui`）中的指纹长按快捷面板，将系统原生单调的扇形有限快捷方式升级为**圆形蜂窝阵列、弧面扇形、空心圆环**样式，同时支持图标自定义排版、多套配置与在线双市场、跨用户双开直选、启动日志审计以及丰富的配置参数修改，带来兼具澎湃光学质感、丝滑鱼眼交互与极高自由度的指纹快捷启动体验。
