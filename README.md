@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/qmryqmm/HyperOpen/releases/latest">
-    <img alt="Latest Release" src="https://img.shields.io/github/v/release/qmryqmm/HyperOpen?label=Release&color=0d84ff&logo=github" />
+    <img alt="Latest Release" src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.qmryqmm.hyperopen?label=Release&color=0d84ff&logo=github" />
   </a>
   <a href="https://github.com/qmryqmm/HyperOpen/releases">
     <img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/qmryqmm/HyperOpen/total?label=GitHub%20%E4%B8%8B%E8%BD%BD&color=2ea44f&logo=github" />
